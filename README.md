@@ -109,12 +109,12 @@ netflix-data-analysis/
 │
 ├── README.md
 ├── netflix_analysis.ipynb
-├── duration_analysis.png.png
-├── movies_vs_tv_shows.png.png
-├── rating_analysis.png.png
-├── titles_added_over_time.png.png
-├── top_countries.png.png
-└── top_genres.png.png
+├── duration_analysis.png
+├── movies_vs_tv_shows.png
+├── rating_analysis.png
+├── titles_added_over_time.png
+├── top_countries.png
+└── top_genres.png
 ```
 
 ## 📊 Project Visualizations
