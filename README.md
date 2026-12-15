@@ -122,23 +122,23 @@ netflix-data-analysis/
 
 ### Movies vs TV Shows
 
-![Movies vs TV Shows](movies_vs_tv_shows.png.png)
+![Movies vs TV Shows](movies_vs_tv_shows.png)
 
 ### Titles Added Over Time
 
-![Titles Added Over Time](titles_added_over_time.png.png)
+![Titles Added Over Time](titles_added_over_time.png)
 
 ### Top 10 Countries
 
-![Top 10 Countries](top_countries.png.png)
+![Top 10 Countries](top_countries.png)
 
 ### Ratings Analysis
 
-![Ratings Analysis](rating_analysis.png.png)
+![Ratings Analysis](rating_analysis.png)
 
 ### Top 10 Genres
 
-![Top 10 Genres](top_genres.png.png)
+![Top 10 Genres](top_genres.png)
 
 ### Duration Analysis
 
@@ -146,5 +146,5 @@ netflix-data-analysis/
 
 ### Summary KPIs
 
-![Summary KPIs](summary_kpi.png.png)
+![Summary KPIs](summary_kpi.png)
 
