@@ -112,7 +112,6 @@ netflix-data-analysis/
 ├── duration_analysis.png.png
 ├── movies_vs_tv_shows.png.png
 ├── rating_analysis.png.png
-├── summary_kpi.png.png
 ├── titles_added_over_time.png.png
 ├── top_countries.png.png
 └── top_genres.png.png
@@ -143,8 +142,4 @@ netflix-data-analysis/
 ### Duration Analysis
 
 ![Duration Analysis](duration_analysis.png)
-
-### Summary KPIs
-
-![Summary KPIs](summary_kpi.png)
 
