@@ -142,7 +142,7 @@ netflix-data-analysis/
 
 ### Duration Analysis
 
-![Duration Analysis](duration_analysis.png.png)
+![Duration Analysis](duration_analysis.png)
 
 ### Summary KPIs
 
