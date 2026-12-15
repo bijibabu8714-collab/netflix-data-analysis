@@ -125,7 +125,7 @@ netflix-data-analysis/
 
 ### Titles Added Over Time
 
-![Titles Added Over Time](titles_added_over_time.png)
+![Titles Added Over Time](titles_added_overtime.png)
 
 ### Top 10 Countries
 
